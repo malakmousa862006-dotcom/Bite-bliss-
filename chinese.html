@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.chinese</title>
+      <meta charset="UTF-8">   
+    </head>
+    <body>
+	<link rel="StyleSheet"href="myStyle.css">
+      <nav>
+       <ul class="top">
+       
+        
+        <li><a href="index.html">Home</a></li>
+
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+
+
+          <li><a href ="logain.html" > login</a></li>
+
+
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+
+<button onclick="toggleTheme()" style="color: white;">Change-Theme</button>
+                  
+            
+        </li>
+  </nav>
+  <div class="paragraph">
+   <img src="maryam.jpg.jpg" alt="chef image" width="200" height="200">
+   <p> <b>“Your favorite recipes start here with Chef 'Mariam Mohmed' 🍜🥢”</b> </p></div>
+   <div class="layout-controls">
+   <button onclick="setLayout('grid')">row</button>
+   <button onclick="setLayout('column')">column</button>
+   </div>
+ <div class="cards" id="cardsContainer">
+ <div class="card">
+    <img src= "shrimprice.jfif" alt="shrimp" width="300" height="300">
+    <h2>Kung Pao shrimp Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+		<li><button onclick="toggleDetails(this)">View Details</button></li></ul>
+    <p class="details">
+		
+	kung pao shrimp with a rice is known for its bold,spicy and slightly sweet flavor
+<br>
+<strong>Ingredients</strong>
+<br>
+Shrimp
+<br>
+Rice
+<br>
+Red or Green bell pepper 
+<br>
+Zucchhini or Cucumber (small cubes)
+<br>
+teaspoon Sesame oil
+<br>
+ 1 teasppon chili paste or hot sause
+<br>
+ 1 teaspoon ginger powder (optional)
+<br>
+ 1 teaspoon honey
+<br>
+<strong>Method</strong>
+<br>
+Mix Shrimp with soy sause and cornstarch(10 minutes).
+<br>
+Stir-fry in hot oil for 1-2 minutes,then remove .
+<br>
+In same pan:fry dried chilies + Sichuan peppercorn + garlic + ginger.
+<br>
+Add peaenuts + green onions,Mix and serve</p>
+ </div>
+  <div class="card">
+    <img src= "dumpling.jfif" alt="dumplings " width="300" height="300">
+    <h2>Dumplings Recipe</h2>
+	
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+		<li><button onclick="toggleDetails(this)">View Details</button></li></ul>
+
+    <p class="details">
+	Dumplings are absolutely delicious and full of flavor. 🥟
+<br>
+<strong>Ingredients</strong>
+<br>
+250 g ground meat (chicken, beef, or pork)
+<br>
+2 tbsp soy sauce
+<br>
+1 tsp sesame oil
+<br> 
+1 tsp grated ginger
+<br>
+2 cloves garlic (minced)
+<br>
+2 green onions (chopped)
+<br>
+cup cabbage (finely chopped)
+<br>
+<strong>Method</strong>
+<br>
+ Mix the filling (ground meat + cabbage + green onion + soy sauce + garlic + ginger).
+<br>
+ Put a small spoon of filling in each wrapper.
+<br>
+ Fold and seal the edges well.
+<br>
+ Fry in a pan with a little oil until the bottom is golden.
+<br>
+ Add a bit of water, cover, and cook for 5 minutes until done.
+</p>
+</div>
+<div class="card">
+    <img src="general tso chicken.jfif"  alt="chicken" width="300" height="300">
+    <h2>General Tso's Chicken Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+		<li><button onclick="toggleDetails(this)">View Details</button></li></ul>
+<p class="details">
+General Tso’s chicken is crispy. 🍗
+<br>
+<strong>Ingredients</strong>
+<br>
+ 500 g chicken breast or thighs (cut into bite-sized pieces)
+<br>
+ 1 egg
+ <br>
+ 3 tbsp cornstarch
+ <br>
+ Salt & pepper
+ <br>
+ Oil for frying
+ <br>
+ <strong>Method</strong>
+ <br>
+ Cut chicken into small pieces, season with salt & pepper, then coat in cornstarch.
+<br>
+ Fry the chicken in hot oil until crispy and golden.
+ <br>
+In a pan, sauté garlic + ginger, then add sauce (soy sauce + sugar + vinegar + ketchup + chili).
+<br>
+ Add a cornstarch slurry (water + cornstarch) to thicken the sauce.
+<br>
+ Toss the fried chicken in the sauce until fully coated.
+ </div>
+ <div class="card">
+    <img src="pekin duck.jfif" alt="pekin" width="300" height="300">
+    <h2>🍽️ Pekin Duck Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+		<li><button onclick="toggleDetails(this)">View Details</button></li></ul>
+<p class="details">	
+Pekin duck is a perfect harmony of crispy skin, tender meat, and rich tradition in every bite. 🦆
+<br>
+<strong>Ingredients</strong>	
+<br>
+1 whole duck 
+<br>
+2–3 tbsp honey
+<br>
+2 tbsp soy sauce
+<br>
+2 tbsp rice vinegar (or regular vinegar)
+<br>
+1 tbsp salt
+<br>
+1 tbsp five-spice powder (optional)
+<br>
+Boiling water (for skin tightening)
+<br>
+<strong>Method</strong>
+<br>
+Clean the duck and pat it dry. Rub it with salt (and a little honey or soy sauce).
+<br>
+Let it dry in the fridge for a few hours or overnight (this makes the skin crispy).
+<br>
+Roast it in the oven until the skin is golden and crispy and the meat is fully cooked.
+<br>
+Slice the duck into thin pieces.
+<br>
+Serve with pancakes, cucumber, green onions, and hoisin sauce, then wrap and eat.
+ </div>
+  <div class="card">
+    <img src="sesame chicken.jfif" alt="Sesame" width="300" height="300">
+    <h2>Sesame Chicken Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+		<li><button onclick="toggleDetails(this)">View Details</button></li></ul>
+		<p class="details">
+		Sesame chicken is the perfect balance of sweet, savory, and crispy—comfort food that feels like a treat in every bite. 🍗
+		<br>
+		<strong>Ingredients</strong>
+		<br>
+ 500 g chicken breast (cut into bite-sized pieces)
+ <br>
+ 1 egg
+ <br>
+ 4 tbsp cornstarch
+ <br>
+Salt & pepper
+<br>
+ Oil for frying
+ <br>
+ <strong>Method</strong>
+<br>
+Cut chicken into bite-sized pieces, season with salt & pepper, then coat with cornstarch.
+<br>
+Fry the chicken until crispy and golden.
+<br>
+In a pan, mix sauce: soy sauce + sugar + vinegar + ketchup + a little garlic.
+<br>
+ Add a little cornstarch mixed with water to thicken the sauce.
+<br>
+ Toss the fried chicken in the sauce and sprinkle sesame seeds on top.
+ </div>
+<div class="card">
+    <img src="dan dan nodels.jfif"  alt="DanDan noodels" width="300" height="300">
+    <h2> Dan Dan Noodels Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+		<li><button onclick="toggleDetails(this)">View Details</button></li></ul>
+		<p class="details">
+		Dan Dan noodles are a bold mix of heat, spice, and comfort—every bite feels rich, savory, and unforgettable. 🍜
+	<br>
+	<strong>Ingredients</strong>
+	<br>
+
+For the noodles:
+<br>
+200–250 g wheat noodles (or egg noodles)
+<br>
+ Water for boiling
+<br>
+ For the sauce:
+<br>
+2 tbsp soy sauce
+<br>
+ 1 tbsp Chinese black vinegar (or regular vinegar)
+ <br>
+ 1 tbsp sesame paste or peanut butter
+ <br>
+ 1 tbsp chili oil
+ <br>
+ 1 tsp sugar
+ <br>
+ 1 tsp sesame oil
+ <br>
+ 2–3 tbsp chicken broth or water
+<br>
+<strong>Method</strong> 
+ <br>
+Cook noodles and set them aside.
+<br>
+In a pan, cook minced pork (or beef) with garlic, soy sauce, and a little chili paste.
+<br>
+Mix the sauce: soy sauce + sesame paste (or peanut butter) + vinegar + chili oil + a little sugar.
+<br>
+Put noodles in a bowl, add the sauce, then the cooked meat on top.
+<br>
+Sprinkle green onions and sesame seeds.
+ </div>
+ <footer>
+    <p>© 2026 Capital University. All Rights Reserved.</p>
+    <p>Faculty of Computer Science & Artificial Intelligence</p>
+</footer>
+<script src="myStyle.js"></script>
+<script>
+function setLayout(type) {
+  const container = document.getElementById("cardsContainer");
+
+  container.classList.remove("grid", "column");
+  container.classList.add(type);
+  localStorage.setItem("layout", type);
+}
+window.onload = function() {
+  const savedLayout = localStorage.getItem("layout") || "grid";
+  setLayout(savedLayout);
+};
+</script>
+
+ </body>
+
+</html> 

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+    <body>
+       <div>
+       <ul class="top">
+       
+        
+        <li><a href="index.html">Home</a></li>
+
+    
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes..."
+                >
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+                
+              
+            
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+
+
+          <li><a href ="logain.html" > login</a></li>
+
+
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+             <button onclick="toggleTheme()" style="color: white;">Change-Theme</button>
+        </li>
+       </ul>
+        </div>
+ <main class="main-signup">
+    <h1>Sign UP</h1>
+   <div class="x">
+    <fieldset>
+      <form class="signUp">
+        <div>
+            <label for="name">User Name : </label><br>
+            <input id="name" type="text" placeholder="user name" >
+        </div> 
+        <div>
+            <label for="email">Email : </label><br>
+            <input id="email" type="text" placeholder="email">
+        </div>  
+        <div> 
+            <label for="pass">Password : </label><br>
+            <input id="pass" type="password"  placeholder="password" >
+        </div>  
+        <div> 
+            <label for="num">Phone Number : </label><br>
+            <input id="num" type="number" placeholder="phone number" >
+        </div>  
+        <div> 
+             <button type="button" onclick="sendMessageOrder()">Sign In </button>
+             <h2 id="result"></h2>
+        </div>
+      </form>
+    </fieldset>
+   </div> 
+ </main>
+<footer>
+    <p>© 2026 Capital University. All Rights Reserved.</p>
+    <p>Faculty of Computer Science & Artificial Intelligence</p>
+</footer>
+<script src="myStyle.js"></script>
+<script>
+   function sendMessageOrder() {
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const pass = document.getElementById('pass').value;
+    const phone = document.getElementById('num').value;
+
+    if (name.trim() === "" || email.trim() === "" || pass.trim() === "" || phone.trim() === "") {
+        alert("All fields are required!");
+        return false;
+    }
+
+    if (pass.length < 8) {
+        alert("Password must be at least 8 characters!");
+        return false;
+    }
+
+    if (phone.length < 11) {
+        window.alert("Please enter a valid phone number (11 digits).");
+        isFormValid = false;
+    }
+
+    localStorage.setItem("userName", name);
+    localStorage.setItem("email", email);
+    localStorage.setItem("password", pass);
+    localStorage.setItem("phone", phone);
+
+    document.getElementById("result").innerHTML = "Acount created succesfully!";
+
+    setTimeout(function() {
+        window.location.href = "index.html"; 
+    }, 2500);
+
+    return false;
+}
+</script>
+</body>
+</html>

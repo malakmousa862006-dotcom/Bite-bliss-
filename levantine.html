@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.Levantine</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="myStyle.css">
+    </head>
+    <body>
+      <nav>
+       <ul class="top">
+        <li><a href="index.html">Home</a></li>
+
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes..."
+                >
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>  
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+          <li><a href ="logain.html" > log-in</a></li>
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+                  <button onclick=" toggleTheme()" style="color: white;">Change-Theme</button>
+        </li>
+      </nav>
+  <div class="paragraph">
+   <img src="mayar.jpg.jpg" alt="chef image" width="200" height="200">
+   <p> <b>“Your favorite recipes start here with Chef 'Mayar Essam' 🍽️✨”</b> </p>
+ </div>   
+ <div class="layout-controls">
+    <button onclick="setLayout('grid')">row</button>
+    <button onclick="setLayout('column')">column</button>
+ </div>
+ <div class="cards" id="cardsContainer">
+ <div class="card">
+    <img src="fattah.jfif"  alt="fattah with shawerma" width="300" height="300">
+    <h2>🍽️ Chicken Shawarma Fattah Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorites <button>❤️</button></li>
+        <li>
+          <button onclick="toggleDetails(this)">View Details</button> 
+          <p class="details">
+            <strong>Ingredients:</strong> <br><br>
+* 2 cups cooked rice<br>
+* 2 chicken breasts (sliced)<br>
+* 1 cup yogurt<br>
+* 2 tbsp tahini (optional)<br>
+* 3 cloves garlic (minced)<br>
+* 2 tbsp vinegar<br>
+* 2 tbsp oil or butter<br>
+* Salt, pepper, and shawarma spices<br>
+* Pita bread (cut into pieces and toasted)<br>
+* Pickles (optional)<br>
+
+⸻<br><br>
+
+<strong>Instructions:</strong><br><br>
+
+1. Prepare the chicken:<br>
+    Marinate chicken with yogurt, garlic, vinegar, oil, salt, pepper, and shawarma spices. Leave it for at least 1 hour.<br>
+
+2. Cook the chicken:<br>
+    Fry or grill the chicken until golden and fully cooked, then slice it.<br>
+
+3. Prepare the bread layer:<br>
+    Toast pita bread pieces until crispy.<br>
+
+4. Assemble the fattah:<br>
+    In a dish, layer toasted bread first, then rice, then chicken.<br>
+
+5. Add sauce:<br>
+    Mix yogurt with garlic, tahini, and salt, then pour it on top.<br>
+
+6. Serve:<br>
+    You can garnish with pickles or nuts if you like.<br>
+
+⸻<br><br>
+
+<strong>Tip:</strong><br><br>
+
+For extra flavor, drizzle a little melted butter on top before serving.<br>
+
+</p>
+      </li>
+    </ul> 
+ </div>
+  <div class="card">
+    <img src="kosablbn.jfif"  alt="kosa blaban" width="300" height="300">
+    <h2>🍽️ Kosa blaban Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorites <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+            <p class="details">
+<strong>Ingredients:</strong><br><br>
+
+* 3–4 zucchinis (kousa), hollowed<br>
+* 200g minced meat<br>
+* 1/2 cup rice (optional)<br>
+* 2 cups yogurt<br>
+* 1 tbsp cornstarch<br>
+* 2 cloves garlic (minced)<br>
+* Salt<br>
+* Black pepper<br>
+* 1 tsp allspice<br>
+* 1 tbsp butter or oil<br>
+* Water (for cooking)<br>
+⸻<br><br>
+<strong>Instructions:</strong> <br><br>
+1. Prepare the zucchini:<br>
+    Wash and hollow the zucchinis carefully without breaking them.<br>
+2. Prepare the filling:<br>
+    Mix minced meat with rice, salt, pepper, and allspice.<br>
+3. Stuff the zucchini:<br>
+    Fill each zucchini with the meat mixture, but don’t overfill.<br>
+4. Cook the zucchini:<br>
+    Place stuffed zucchini in a pot, cover with water, and cook until tender.<br>
+5. Prepare the yogurt sauce:<br>
+    Mix yogurt with cornstarch and cook on low heat while stirring until thick.<br>
+6. Combine:<br>
+    Add cooked zucchini into the yogurt sauce and mix gently.<br>
+⸻<br><br>
+<strong>Tip:</strong><br><br>
+Let it sit a few minutes after cooking so the flavors blend perfectly.<br>
+            </p>
+        </li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="maria.jfif"  alt="Maria" width="300" height="300">
+    <h2>🍽️ Maria Shawarma Sandwich Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorites <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+            <p class="details">
+<strong>Ingredients:</strong><br><br>
+
+* Maria bread (or soft flatbread)<br>
+* 2 chicken breasts (sliced)<br>
+* 1 onion (sliced)<br>
+* 1 bell pepper (optional)<br>
+* 2 tbsp yogurt<br>
+* 2 tbsp garlic sauce or mayonnaise<br>
+* 1 tbsp vinegar<br>
+* Shawarma spices<br>
+* Pickles<br>
+* Oil for cooking<br>
+
+⸻<br><br>
+
+<strong>Instructions:</strong><br><br>
+
+1. Prepare the chicken:<br>
+    Marinate chicken with yogurt, vinegar, spices, salt, and pepper. Leave it for at least 30 minutes.<br>
+
+2. Cook the chicken:<br>
+    Cook chicken with onions and peppers in a pan until golden and fully cooked.<br>
+
+3. Prepare the sauce:<br>
+    Mix garlic sauce or mayonnaise with a little yogurt.<br>
+
+4. Assemble the sandwich:<br>
+    Open Maria bread, add chicken, sauce, and pickles.<br>
+
+5. Toast (optional):<br>
+    Grill it on a pan for a crispy taste.<br>
+
+⸻<br><br>
+
+<strong>Tip:</strong><br><br>
+
+For extra flavor, use garlic toum sauce for an authentic Syrian taste.<br>
+            </p>
+            </li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="fatosh.jfif"  alt="fatosh" width="300" height="300">
+    <h2>🍽️ Fattoush Salad Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorites <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+            <p class="details">
+<strong>Ingredients:</strong><br><br>
+
+* Lettuce (chopped)<br>
+* Tomatoes (chopped)<br>
+* Cucumber (chopped)<br>
+* Radish (optional)<br>
+* Green onions<br>
+* Parsley<br>
+* Mint leaves<br>
+* 1 pita bread<br>
+* 2 tbsp olive oil<br>
+* 1 tbsp lemon juice<br>
+* 1 tbsp vinegar<br>
+* Salt<br>
+* Black pepper<br>
+* Sumac<br>
+
+⸻<br><br>
+
+<strong>Instructions:</strong><br><br>
+
+1. Prepare the bread:<br>
+    Cut pita bread into pieces and toast or fry until crispy.<br>
+
+2. Prepare the vegetables:<br>
+    Wash and chop all vegetables into small pieces.<br>
+
+3. Make the dressing:<br>
+    Mix olive oil, lemon juice, vinegar, salt, pepper, and sumac.<br>
+
+4. Combine:<br>
+    In a large bowl, mix all vegetables with the dressing.<br>
+
+5. Add bread:<br>
+    Add crispy pita bread on top and mix gently before serving.<br>
+
+⸻<br><br>
+
+<strong>Tip:</strong><br><br>
+
+Add sumac generously for the authentic Lebanese-Shami flavor.<br>
+            </p>   
+            </li>
+
+    </ul>
+ </div>
+  <div class="card">
+    <img src="halawa.jfif"  alt="Halawet El Jibn" width="300" height="300">
+    <h2>🍽️ Halawet El Jibn Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorites <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+            <p class="details">
+<strong>Ingredients:</strong><br><br>
+
+* 1 cup semolina<br>
+* 1 cup water<br>
+* 1 cup sugar<br>
+* 1 cup mozzarella or Akkawi cheese<br>
+* Rose water<br>
+* Whipped cream<br>
+* Pistachios<br>
+
+⸻<br><br>
+
+<strong>Instructions:</strong><br><br>
+
+1. Make dough:<br>
+    Cook semolina with water and sugar until soft dough forms.<br>
+
+2. Add cheese:<br>
+    Mix cheese into the warm dough until smooth.<br>
+
+3. Roll:<br>
+    Roll dough thin and cut into strips.<br>
+
+4. Fill:<br>
+    Add whipped cream inside and roll.<br>
+
+5. Serve:<br>
+    Top with syrup and pistachios.<br>
+
+⸻<br><br>
+<strong>Tip:</strong><br><br>
+Best served chilled for a soft and stretchy texture.<br>
+             </p>   
+            </li>
+
+    </ul>
+ </div>
+<div class="card">
+    <img src="aoma.jfif"  alt="Awameh " width="300" height="300">
+    <h2>🍽️ Awameh (Loukoumades) Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorites <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+            <p class="details">
+<strong>Ingredients:</strong><br><br>
+
+* 2 cups flour<br>
+* 1 tbsp cornstarch (optional for crispiness)<br>
+* 1 tsp yeast<br>
+* 1 tsp sugar<br>
+* 1 pinch salt<br>
+* 1 ½ cups warm water<br>
+* Oil for frying<br>
+* Sugar syrup (sugar + water + lemon juice)<br>
+* Optional: pistachios or sesame for garnish<br>
+
+⸻<br><br>
+<strong>Instructions:</strong><br><br>
+
+1. Prepare the dough:<br>
+    Mix flour, yeast, sugar, salt, and warm water until you get a smooth sticky batter. Let it rest for 1 hour.<br>
+
+2. Fry the dough:<br>
+    Heat oil, then drop small balls of dough using a spoon. Fry until golden and crispy.<br>
+
+3. Prepare syrup:<br>
+    Boil sugar, water, and lemon juice until slightly thick, then let it cool.<br>
+
+4. Coat:<br>
+    Dip the hot awameh in cold syrup or pour syrup over them.<br>
+
+5. Serve:<br>
+    Garnish with pistachios if you like.<br>
+
+⸻<br><br>
+
+<strong>Tip:</strong><br><br>
+The contrast between hot awameh and cold syrup gives the perfect crispy-soft texture.<br>
+            </p>    
+            </li>
+
+    </ul>
+ </div> 
+ </div>
+ <footer>
+ <p> © 2026  Helwan University. All Rights Reserved .</p>
+<p> Faculty of Computer Science and Artificial Intelligence</p>
+</footer>
+<script src="myStyle.js"></script>
+<script>
+function setLayout(type) {
+  const container = document.getElementById("cardsContainer");
+
+  container.classList.remove("grid", "column");
+  container.classList.add(type);
+  localStorage.setItem("layout", type);
+}
+
+window.onload = function() {
+  const savedLayout = localStorage.getItem("layout") || "grid";
+  setLayout(savedLayout);
+};
+</script>
+    
+    </body>
+    </body>
+</html>

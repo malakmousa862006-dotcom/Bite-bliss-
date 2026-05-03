@@ -1,0 +1,468 @@
+
+
+
+.home-padge{
+    background-image: url('IMG-20260424-WA0046.jpg');
+
+}
+
+
+
+
+.top{
+    background-color: #2c3e50;
+    
+    justify-content: center;
+    align-items: center;
+    padding:  15px 50px;
+    
+    list-style-type: none;
+    margin: 0;
+    padding: 10;
+    display: flex;
+    align-items: center;
+}
+
+.top li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 16px 15px;
+    text-decoration: none;
+    font-size: 17px; 
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.top li a:hover {
+    background-color: #34495e;
+    border-radius: 4px;
+}
+
+   .search{
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 100px;
+    padding: 5px 15px;
+    margin-left: 2px;
+    height: 35px;
+}
+
+  .search input {
+    border: none;
+    outline: none;
+    font-size: 15px;
+    width: 50px;
+    background: transparent;
+}
+
+.search button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #2c3e50;
+    font-size: 15px;
+    padding: 2;
+    margin-left: 8px;
+}
+/* #theme-toggle{
+    font-size: 20px;
+    margin-left: 15px;
+    color: beige;
+} */
+
+/* Dark Mode */
+
+body.dark {
+    background-image: url("6028129880504994843.jpg");
+}
+
+/* Navbar */
+.dark .top {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 50px;
+    list-style: none;
+}
+
+.dark .top li a {
+    color: white;
+    padding: 16px 15px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.dark .top li a:hover {
+    background-color: lightgray;
+    border-radius: 4px;
+}
+
+/* Search */
+.dark .search {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 100px;
+    padding: 5px 15px;
+    height: 35px;
+}
+
+.dark .search input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.dark .search button {
+    border: none;
+    background: none;
+    color: black;
+    cursor: pointer;
+}
+
+/* Paragraph */
+.dark .paragraph {
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    padding-left: 150px;
+}
+
+.dark .paragraph p {
+    color: white;
+}
+
+/* Cards */
+.dark .card {
+    border: 30px solid black;
+    background-color: rgb(180, 178, 178);
+    color: white;
+}
+
+.dark .card a {
+    color: white;
+}
+
+/* Footer */
+.dark footer {
+    background-color: black;
+    color: white;
+}
+
+/* Titles */
+.dark h1,
+.dark h2,
+.dark h3 {
+    color: white;
+}
+
+/* Button */
+.dark button {
+    border: 2px solid white;
+    color: white;
+    background: transparent;
+}
+
+.dark button:hover {
+    background-color: black;
+}
+.dark button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: black;
+  border-radius: 50px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.dark button:hover {
+  background-color: black;
+  color: white;}
+
+/* Details Animation */
+.dark .details {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.dark .card.active .details {
+    max-height: 2000px;
+}
+
+.video-section{
+    display: flex;
+    justify-content: center; /* توسيط افقي*/
+    margin-top: 40px;/*  يبعد عن الناف بار*/
+    margin-bottom: 50px;/* يبعد  عن كونتن لشيفات*/
+    
+    
+}
+.video-card{
+    background-color:rgba(255, 255, 255, 0.85) ;
+    border: 20px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    width: 60%;/*عرض المربع نسبه لصفحه*/
+    text-align: center;
+    
+    
+    
+
+
+
+}
+.video-card  video{ /* video in mrob3*/
+width: 100%;
+border-radius:10px ;
+
+outline: none;
+
+}
+
+
+
+
+.chefs-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.chef-card {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chef-card:hover {
+    transform: translateY(-10px);
+ 
+}
+
+.chef-card img {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2c3e50;
+    margin-bottom: 15px;
+}
+
+.chef-card h3 {
+    color: #2c3e50;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0 0 10px 0;
+    font-size: 30px;
+}
+
+.chef-card p {
+    color: #2c3e50;
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+body{
+    background-image: url("img.jpeg");
+
+}
+.top_bar{
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    
+}
+
+.top_bar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.top_bar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 16px 15px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.top_bar li a:hover {
+    background-color: #34495e;
+    border-radius: 4px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 100px;
+    padding: 5px 15px;
+    margin-left: 20px;
+    height: 35px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    font-size: 15px;
+    width: 150px;
+    background: transparent;
+}
+
+.search-box button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #2c3e50;
+    font-size: 15px;
+    padding: 0;
+    margin-left: 8px;
+}
+ .chef-card{
+    border: 4px solid #34495e;
+    border-radius: 10px;
+    width: 320px;
+    padding: 15px;
+
+
+
+ }
+ .chef-card p{
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+
+ }
+
+.paragraph{
+    border: 10px solid #34495e ;
+    align-items: center;
+    display: flex;
+    margin-top: 10px;
+    padding-left: 150px;
+
+}
+.paragraph img{
+   
+    border-radius: 50%;
+  
+}
+.paragraph p{
+    color :#2c3e50;
+    font-size:xx-large;
+
+  
+}
+
+.card  {
+     width: 450px;
+     height: auto;
+     border: 30px solid #2c3e50  ;
+     border-radius :30px;
+     display: flex;
+     flex-direction: column;
+     background-color:antiquewhite;
+     align-items: center;
+     margin: 50px;
+     color: #2c3e50;
+     
+
+}
+.chef-card img{
+      border-radius: 50%;
+}
+.chef-card a{
+    color: #2c3e50;
+    text-decoration: none;
+}
+button{
+    background-color: transparent;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    flex-wrap: wrap;
+}
+
+.detalis {  
+    max-height: 0;  
+    overflow: hidden;  
+    transition: 0.4s ease; /* ضيفت ease علشان الحركة تكون أنعم */
+    padding: 0 20px;
+} 
+
+.card.active {  
+    transform: scale(1.05);
+}
+
+.card.active .detalis {  
+    max-height: 200px;  
+    margin-top: 10px;
+}
+footer{
+color: white;
+background-color: #2c3e50;
+padding: 10px;
+text-align: center;
+}
+button {
+  background-color: transparent;
+  border: 2px solid pink;
+  color: #2c3e50;
+  border-radius: 50px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: pink;
+  color: white;}
+
+
+
+
+
+  .cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cards.grid {
+  flex-direction: row;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+
+.cards.column {
+  flex-direction: column;
+  align-items: center;
+flex-wrap:wrap;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}

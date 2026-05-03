@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<head><title>Login</title></head>
+<body>
+    <div>
+       <ul class="top">
+       
+        
+        <li><a href="index.html">Home</a></li>
+
+        
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes..."
+                >
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+
+
+          <li><a href ="login.html" > login</a></li>
+
+
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+             <button onclick="toggleTheme()" style="color: white;">Change-Theme</button>
+        </li>
+       </ul>
+        </div>
+<link rel="stylesheet" href="login.css">
+
+<h2>Login to your account 📌</h2>
+<div class="x">
+<form>
+<label><h3>Email:</h3></label><input id="email" type="text" placeholder="Enter your email" >
+<label><h3>Password:</h3></label><input id="pass" type="password" placeholder="Enter your Password" >
+<button type ="button" onclick="sendMessageOrder()">Get started </button>
+    <h2 id="result"></h2>
+</div>
+<script src="myStyle.js"></script>
+ <script>
+ function sendMessageOrder(){
+
+    const email = document.getElementById('email').value;
+    const password = document.getElementById('pass').value;
+
+    if (email === ""){
+        alert("Your email is required");
+        return false;
+    }
+    else if (!email.includes("@")) {
+        alert("Please enter a valid email");
+        return false;
+    }
+
+    if (password.length < 8 ){
+       alert("Password must contain at least 8 characters!");
+       return false;
+    }
+    localStorage.setItem("email", email);
+    localStorage.setItem("password", password);
+    
+    const name = localStorage.getItem("username")
+   document.getElementById("result").innerHTML =
+    `Welcome back`;
+
+
+    setTimeout(function(){
+       window.location.href = "index.html";
+    }, 2500);
+
+    return false;
+};
+</script>
+
+<footer>
+<p>&copy; 2026 Capital University.All Rights Reserved.</p>
+<p>Faculty of Computer & Artificial Intelligence</p>
+</footer>
+</body>
+</html>

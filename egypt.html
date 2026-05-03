@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.egypt</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="myStyle.css">
+    </head>
+    <body>
+      <nav>
+       <ul class="top">
+         <li><a href="index.html">Home</a></li>
+        
+         <li><a href="make_order.html">Make Order</a></li>
+   <li>
+            <div class="search">
+                <input type="text" placeholder="Search for recipes...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+  </li>  
+         <li><a href="about_us.html">About Us</a></li>
+         <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href="contact_us.html">Contact Us</a></li>
+        <li><a href="logain.html">Login</a></li>
+        <li><a href="signup.html">sign_up</a></li>
+        <li><button onclick="toggleTheme()" style="color: white;">Change-Theme</button></li>
+  </ul>
+  </nav>
+  <div class="paragraph">
+   <img src="noureen.jpg.jpg" alt="chef image" width="200" height="200">
+   <p> <b>“Your favorite recipes start here with Chef 'NOUREEN HANY' 🍽️✨”</b> </p>
+</div>   
+<div class="layout-controls">
+<button onclick="setLayout('grid')">row</button>
+<button onclick="setLayout('column')">column</button>
+</div>
+<div class="cards" id="cardsContainer">
+<div class="card">
+    <img src="makaronabashamel.jfif"  alt="macaronabachamel" width="300" height="300">
+    <h2>🍽️ MACARONA BACHAMEL Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+ <li><button onclick="toggleDetails(this)">View Details</button>
+    <p class="details">
+ Core Ingredients:
+Pasta: 1 lb (500g) Penne or Rigatoni, cooked al dente.
+Meat Mixture (Sauce):
+1 lb ground beef or lamb.
+1 onion, chopped or grated.
+2 tbsp tomato paste or tomato sauce.
+Spices: Salt, black pepper, and commonly 
+to 
+tsp ground cinnamon or allspice for flavor.
+Optional: Garlic.
+Bechamel Sauce:
+4–5 tbsp butter (or mix of oil and butter).
+4–5 tbsp all-purpose flour.
+3–4 cups milk.
+
+tsp nutmeg (essential for flavour).
+Optional: Chicken broth (often used in place of some milk for more flavor).
+Optional: 1 egg or cream/cheese triangles for extra richness.
+Topping: Shredded mozzarella or mozzarella/roomi cheese. 
+</p></li>
+ </ul>
+</div>
+  <div class="card">
+    <img src="ma7shi.jfif"  alt="kronb" width="300" height="300">
+    <h2>🍽️ mahshi kronb Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+         <li><button onclick="toggleDetails(this)">View Details</button>
+  <p class="details"> Core Ingredients:
+       Cabbage: 1 large green cabbage.
+       Stuffing (Rice Mixture):
+       Rice: 1-2 cups short-grain Egyptian rice (washed).
+       Herbs: 1 bunch each of fresh parsley, cilantro, and dill,
+    finely chopped.
+       Tomato Sauce: 2-3 pureed tomatoes and 3 tbsp tomato paste.
+       Onions: 1-2 medium onions, finely minced or grated.
+       Garlic: 4–6 cloves, minced.
+       Spices: Ground cumin, coriander, salt, black pepper, and dried mint.
+       Fat: Olive oil or butter.
+       Cooking Liquid: Vegetable, chicken, or duck broth.
+       Optional: 2 tbsp pomegranate molasses, chili flakes, or ground meat(beef/lamb).  
+       Key Preparation Steps:
+      Prepare Leaves: Blanch the cabbage head in boiling water
+   with cumin and salt,
+      then separate leaves and remove the thick stems.
+      Make Filling: Sauté onions and garlic, add tomato paste
+   and tomato sauce, simmer,
+   then mix with raw rice, herbs, oil, and spices.
+      Roll and Cook: Stuff small amounts of rice mixture 
+   into cabbage leaves, roll tightly,
+   and layer in a pot. Cover with broth and simmer until tender. 
+   </p>
+   </li>
+   </ul>
+</div>
+<div class="card">
+    <img src="molokhia.jfif"  alt="Molokhiya" width="300" height="300">
+    <h2>🍽️ Molokhiya Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+  <p class="details">
+  Key components of the dish include:
+The Greens: Fresh or frozen jute mallow leaves, known for a taste similar
+ to spinach with a slight bitterness.
+The Base: A rich broth made from chicken, beef, or rabbit.
+The Tasha (Aroma): A crucial finishing touch made by frying minced garlic and g
+round coriander in ghee or oil until golden and aromatic, which is then added to the soup.
+Acid/Sides: Often seasoned with fresh lemon juice and served with vermicelli rice, pita bread, 
+or chopped onions in vinegar. 
+Serious Eats
+Serious Eats
+While Egyptian styles are typically soup-like and minced, Levantine (Syrian/Lebanese) versions often
+ use the leaves whole.
+ </p>
+ </li>
+
+    </ul>
+</div>
+<div class="card">
+    <img src="falafel.jfif"  alt="falafel" width="300" height="300">
+    <h2>🍽️ Falafel Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+         <p class="details">
+      Core Ingredients for Traditional Ta'ameya:<br>
+Base: 2 cups Dried Split Fava Beans (peeled and soaked for 12–24 hours).
+Herbs (Abundant): Fresh cilantro, parsley, and/or dill.
+Alliums: Leeks, green onions, or yellow onions.
+Garlic: Several fresh cloves.
+Spices: Ground coriander, ground cumin, salt, and black pepper.
+Texture/Leavening: Baking soda or baking powder (added just before frying).
+Topping: Toasted sesame seeds (optional, for coating).
+Frying: Vegetable oil. 
+Silk Road Recipes
+Silk Road Recipes
++5
+Key Differences & Tips
+Fava Bean Base: Using dried fava beans is essential for the authentic
+, soft, bright green interior.
+Fresh Herbs: The intense green color comes from a high proportion of fresh herbs.
+Consistency: The mixture should be blended until it is fine but not a smooth paste,
+ resembling thick, wet sand.
+Lightness: Whipping the mixture in the food processor and adding baking soda makes 
+them fluffy. 
+</p></li>
+    </ul>
+</div>
+  <div class="card">
+    <img src="basbosa.jfif"  alt="basbusa" width="300" height="300">
+    <h2>🍽️ basbusa Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+  <p class="details">
+  ingredients:
+  Semolina: 1–3 cups fine or coarse semolina flour (coarse often preferred for texture).
+         Fat: 
+        cup melted ghee or unsalted butter (ghee offers a more traditional, rich flavor).
+        Sweetener: 
+        to 1 cup granulated sugar.
+        Binder/Moisture: 1 cup plain yogurt or Greek yogurt.
+        Leavening:20min relaxing gor dough.
+        2teaspoons baking powder.
+        Optional Enhancements: 
+        cup shredded coconut, 1 tablespoon honey, or 1 teaspoon vanilla extract.
+         Pan Prep: 1 tablespoon tahini (creates a crisp bottom) or extra ghee. 
+        Simple Syrup Ingredients
+       2 cups granulated sugar.
+       1cup of water.
+       1 teaspoon lemon juice.
+       Optional: 1–2 teaspoons rose water or orange blossom water. 
+       Topping:
+      Whole blanched almonds (placed on each piece before baking). 
+        nuts.
+      Preparation Summary:
+     Mix the dry ingredients, add the wet ingredients, press into a greased pan, 
+  cut into diamond shapes, and bake at 30-35 minutes until golden. 
+  Pour cold syrup over the hot cake immediately after removing from the oven.
+  </p>
+   </li>
+    </ul>
+</div>
+<div class="card">
+    <img src="koshari.jfif"  alt="koshary" width="300" height="300">
+    <h2>🍽️ koshary Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)">View Details</button>
+  <p class="details">
+    Key Components of Koshari:
+Base: A mixture of rice, brown lentils, vermicelli noodles,
+ and small macaroni (such as elbow or ditalini).
+Sauce 1 (Tomato): A spiced tomato sauce made with oil 
+(often from frying onions), minced garlic, tomato paste, 
+tomato sauce, cumin, coriander, and vinegar.
+Sauce 2 (Dakkah/Vinegar): A tangy sauce made from vinegar, garlic, lemon juice, and cumin.
+Toppings: Generous amounts of deeply fried, crispy onions and boiled chickpeas. 
+Food Fashion Party
+Food Fashion Party
+
+It is often served with additional hot sauce (shatta) on the side for added spice. 
+</p>
+</li>
+    </ul>
+ </div>
+</div> 
+   <script src="myStyle.js"></script>
+   <script>
+function setLayout(type) {
+  const container = document.getElementById("cardsContainer");
+
+  container.classList.remove("grid", "column");
+  container.classList.add(type);
+
+  // نحفظ اختيار المستخدم
+  localStorage.setItem("layout", type);
+}
+
+// لما الصفحة تفتح
+window.onload = function() {
+  const savedLayout = localStorage.getItem("layout") || "grid";
+  setLayout(savedLayout);
+};
+</script>
+    
+    </body>
+
+ <footer>
+ <p>&copy;2026 Helwan University.AllRights Reserved.</p>
+ <p>Faculty of Computer Science & Artificial Intelligence.</p>
+ </footer>
+</html>

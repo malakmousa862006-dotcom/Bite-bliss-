@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.italian</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="myStyle.css">
+    </head>
+    <body>
+      <nav>
+       <ul class="top">
+         <li><a href="index.html">Home</a></li>
+         <li><a href="make_order.html">Make Order</a></li>
+         <li><a href="about_us.html">About Us</a></li>
+         <li><a href="top_recipes.html">Top Recipes</a></li>
+
+         <li>
+            <div class="search-box">
+                <input type="text" placeholder="Search for recipes...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+         </li>
+        <li><a href="contact_us.html">Contact Us</a></li>
+        <li><a href="logain.html">Login</a></li>
+        <li><a href="signup.html">sign_up</a></li>
+        <li>
+          <button onclick="toggleTheme()" style="color: white;">Change Theme</button>
+        </li>
+      </ul>
+  </nav>
+  <div class="paragraph">
+   <img src="nouran.jpg.jpg" alt="chef image" width="200" height="200">
+   <p> <b>“Your favorite recipes start here with Chef 'Nouran Ahmed' 🍽️✨”</b> </p>
+ </div>   
+ <div class="layout-controls">
+<button onclick="setLayout('grid')">row</button>
+<button onclick="setLayout('column')">column</button>
+</div>
+ <div class="cards" id="cardsContainer">
+ <div class="card">
+    <img src="lasagna italian.jfif"  alt="Lasagna" width="300" height="300">
+    <h2>🍽️ Lasagna Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+      <strong>Ingredients:</strong></br>
+      500g Ground beef, onion,cloves Garlic,Tomato passata, Tomato paste, Dried oregano,
+      500g Ricotta cheese, egg, Shredded mozzarella, Grated Parmesan,
+       Fresh parsley,12-15 Lasagna sheets, Olive oil, salt, and black pepper.</br>
+       <strong>Preparation:</strong></br>
+       In a large pan, brown the ground beef with onions and garlic over medium heat. Stir in the tomato paste, passata, and oregano. 
+       Season generously and let it simmer for 20 minutes until thickened.In a medium bowl, combine the ricotta, beaten egg, half of the parmesan,
+      and chopped parsley. Mix until smooth.Spread a thin layer of meat sauce at the bottom of a rectangular baking dish. Arrange a layer of pasta
+      sheets on top. Follow with a layer of the ricotta mixture, then a sprinkle of mozzarella.Continue layering (Pasta -> Meat -> Ricotta -> Mozzarella)
+       until all ingredients are used. Ensure the final layer is a heavy coating of mozzarella and the remaining parmesan.Cover with foil and bake at 190°C 
+       for 25 minutes. Remove the foil and bake for an additional 15 minutes until the cheese is golden and bubbling
+    </p>
+
+
+    </ul>
+ </div>
+  <div class="card">
+    <img src="pizza.jfif"  alt="pizza" width="300" height="300">
+    <h2>🍽️ Pizza Napoletana Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+      <strong>Ingredients:</strong></br>
+      Bread flour,
+      Water,
+      Fresh yeast,
+      Sea salt,
+      San Marzano tomatoes,
+      Fresh mozzarella (fior di latte),
+      Fresh basil,
+      Extra virgin olive oil.</br>
+   <strong>Preparation:</strong></br>
+Dissolve the yeast and salt in room temperature water.
+Gradually add the flour and mix by hand until a shaggy mass forms.
+Knead the dough on a flat surface for about 10 to 15 minutes until smooth and elastic.
+Place the dough in a bowl, cover with a damp cloth, and let it rise for 8 to 24 hours for maximum flavor.
+Divide the dough into equal portions and roll them into tight, smooth balls.
+Let the balls rest for another 2 hours at room temperature.
+Press the center of a dough ball and stretch it outward to create a thin base with a raised border.
+Spread a thin layer of crushed tomatoes over the base and add slices of mozzarella and fresh basil.
+Transfer to a preheated pizza stone or baking steel at the highest oven temperature (typically 250°C to 280°C).
+Bake for 5 to 7 minutes until the edges are puffed and charred in spots.
+Finish with a drizzle of olive oil and serve while hot.
+  </p>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="ragu italian.jfif"  alt="Ragù alla bolognese" width="300" height="300">
+    <h2>🍽️ Ragù alla bolognese Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+    <strong>Ingredients:</strong></br>
+       Onion, Celery, and Carrots (finely diced soffritto),High-quality ground beef and finely minced pancetta (optional) 
+       or extra beef,whole milk and a rich beef or vegetable stock,Tomato paste, olive oil, butter, salt, 
+       black pepper, and a pinch of nutmeg.</br>
+    <strong>Preparation:</strong>
+      Melt the butter with olive oil in a heavy pot. Add the diced onion, celery, and carrots. Cook slowly on medium-low
+      heat until the vegetables are sweet and very soft.Add the ground meat to the pot. Increase the heat slightly and cook until the meat is
+      browned and the juices have mostly evaporated.Pour in the milk and add a pinch of nutmeg. Simmer gently, stirring occasionally, until the 
+      milk has been absorbed by the meat. This creates a rich, creamy foundation.Stir in the tomato paste and cook for 2 minutes to take the raw edge
+      off. Add enough stock to just submerge the meat.Turn the heat down to the lowest simmer. Cover the pot partially and let it cook for at least 3 hours.
+       Stir every 30 minutes, adding a small splash of stock if the sauce looks too thick. 
+    </p>
+    </ul>
+ </div>
+ <div class="card">
+    <img src="arrancini italian.jfif"  alt="Arancini" width="300" height="300">
+    <h2>🍽️ Arancini Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+    <strong>Ingredients:</strong><br>
+      500g Arborio or Carnaroli rice, 1.2L Vegetable/Chicken stock, 1 small Onion,Parmesan, thick Ragu, Steamed peas,
+      Mozzarella (cubed),Flour, Water,Breadcrumbs, Oil .<br>
+    <strong>Preparation:</strong>
+      Melt butter in a large pan and sauté the onion until translucent. Add the rice and "toast" it for 2 minutes until the edges are translucent.
+      Add the stock one ladle at a time, stirring frequently. Wait for the liquid to be absorbed before adding the next. Stop when the rice is al dent 
+      Stir in the remaining butter and parmesan. Spread the risotto thinly on a large baking sheet and let it cool to room temperature,
+      then chill in the fridge for at least 2 hours.With damp hands, scoop a ball of cold risotto. Use your thumb to make a well. Stuff with a teaspoon of ragu, 
+      a few peas, and a cheese cube. Seal the rice over the top to create a smooth sphere or cone shape. Whisk an egg, then roll the balls in breadcrumbs for a much crunchier shell.
+      Deep fry at 180°C for about 5-6 minutes until the exterior is a deep orange color .
+    </p>
+
+
+    </ul>
+ </div>
+  <div class="card">
+    <img src="pasta italian.jfif"  alt="pasta alla genovese" width="300" height="300">
+    <h2>🍽️ Pasta alla genovese Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+    <strong>Ingredients:</strong><br>
+      Yellow onions, Carrot, Celery,Beef chuck , Bay leaf, olive oil, 
+      Salt, Black pepper, Rigatoni, Parmesan cheese<br>
+    <strong>Preparation:</strong><br>
+      Finely dice the carrots and celery. In a heavy-bottomed pot, heat the olive oil and sauté the dice until softened.
+      Add the beef chunks to the pot. Sear them on high heat until they develop a deep brown crust on all sides. This creates the base flavor for the entire dish.
+      Pile all the sliced onions on top of the beef. Toss in the bay leaves. Lower the heat to the absolute minimum and cover the pot with a very tight lid.
+      Cook for 3 to 5 hours. The onions will release their juices and slowly braise the beef. Check occasionally to ensure nothing is sticking; if it looks dry, add a small splash of beef stock.
+      Once the onions have turned a deep, golden brown and the meat is falling apart, remove the lid. Add a splash of beef stock and turn the heat up slightly. Stir frequently until the sauce thickens into a rich, glossy jam.
+      Cook the pasta in salted water until al dente. Reserve a cup of pasta water, then drain. Toss the pasta into the sauce, adding a bit of the reserved water and a heavy dusting of cheese to create a silky coating.
+    </p>
+    </ul>
+ </div>
+<div class="card">
+    <img src="pollo italian.jfif"  alt="pollo alla cacciatora" width="300" height="300">
+    <h2>🍽️ pollo alla cacciatora Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+    <strong>Ingredients:</strong><br>
+      Chicken thighs, Chicken drumsticks,Onion, Garlic, Bell peppers, Carrots, Celery
+      Tomato passata, Chicken stock,Rosemary, Thyme, Bay leaves, Black olives, olive oil, Salt, Black pepper<br>
+    <strong>Preparation:</strong><br> 
+      Season the chicken pieces generously with salt and pepper. In a large heavy-bottomed skillet or pot, heat the olive oil and brown the chicken over medium-high heat until the skin is golden and crispy. Remove the chicken and set it aside on a plate.
+      In the same pan, add the sliced onion, diced carrots, celery, and bell peppers.Sauté them in the remaining fat until the vegetables soften. Stir in the minced garlic and cook until fragrant.Add the rosemary, thyme, and bay leaves. Pour in a splash of chicken
+      stock to deglaze the pan, scraping the bottom to release the flavorful browned bits. Stir in the tomato passata and the rest of the stock. Return the browned chicken pieces to the pot, nestling them into the liquid. 
+      Lower the heat to a simmer and cover. Cook for about 30 to 40 minutes until the chicken is tender. About ten minutes before finishing, stir in the black olives.Remove the lid and simmer for a few more minutes 
+      to thicken the sauce. Taste for seasoning and remove the herb sprigs before serving.
+    </p>
+
+
+    </ul>
+ </div> 
+ </div>
+ <script src="myStyle.js"></script>
+ <script>
+function setLayout(type) {
+  const container = document.getElementById("cardsContainer");
+
+  container.classList.remove("grid", "column");
+  container.classList.add(type);
+
+  localStorage.setItem("layout", type);
+}
+window.onload = function() {
+  const savedLayout = localStorage.getItem("layout") || "grid";
+  setLayout(savedLayout);
+};
+</script>
+    </body>
+<footer>
+ <p> © 2026  Helwan University. All Rights Reserved .</p>
+<p> Faculty of Computer Science and Artificial Intelligence</p>
+</footer>
+</html>

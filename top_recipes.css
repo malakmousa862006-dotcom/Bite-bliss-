@@ -1,0 +1,281 @@
+body{
+    background-image: url("IMG-20260424-WA0046.jpg");
+}
+.top{
+    background-color: #2c3e50;
+    
+    justify-content: center;
+    align-items: center;
+    padding:  15px 50px;
+    
+    list-style-type: none;
+    margin: 0;
+    padding: 10;
+    display: flex;
+    align-items: center;
+}
+
+.top li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 16px 15px;
+    text-decoration: none;
+    font-size: 17px; 
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.top li a:hover {
+    background-color: #34495e;
+    border-radius: 4px;
+}
+
+   .search{
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 100px;
+    padding: 5px 15px;
+    margin-left: 2px;
+    height: 35px;
+}
+
+  .search input {
+    border: none;
+    outline: none;
+    font-size: 15px;
+    width: 50px;
+    background: transparent;
+}
+
+.search button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #2c3e50;
+    font-size: 15px;
+    padding: 2;
+    margin-left: 8px;
+}
+#theme-toggle{
+    font-size: 20px;
+    margin-left: 15px;
+    color: beige;
+}
+h1{
+    color:#071a2e;
+    text-align: center;
+}
+h2,h3{
+    color: #2c3e50;
+    font-size:xx-large;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 400px;
+    height: auto;
+    border: 5px solid #071a2e;
+    color: #2c3e50;
+    border-radius :15px;
+    flex-direction: column;
+    background-color:white;
+    align-items: center;
+    margin:50px;
+    
+}
+
+.card img{
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid #071a2e;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.rank {
+    background-color:#071a2e;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 25px;
+    margin-right: 10px;
+}
+.rank:hover{
+    background-color:white;
+    color: #071a2e;
+}
+.details {  max-height: 0;  overflow: hidden;  transition: 0.4s;} 
+.card.active {  
+         transform: scale(1.05);
+ }
+.card.active .details { 
+     max-height: 2000px;  margin-top: 10px;
+}
+button {
+  background-color: transparent;
+  border: 2px solid pink;
+  color: #2c3e50;
+  border-radius: 50px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: pink;
+  color: white;
+}
+footer{
+    color:white;
+    background-color: #2c3e50;
+    text-align: center;
+    padding: 10px;
+}
+
+
+/*Dark mode*/
+
+
+body.dark{
+    background-image: url("6028129880504994843.jpg");
+
+}
+.dark .top{
+    background-color: black;
+    
+    justify-content: center;
+    align-items: center;
+    padding:  15px 50px;
+    
+    list-style-type: none;
+    margin: 0;
+    padding: 10;
+    display: flex;
+    align-items: center;
+}
+
+.dark .top li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 16px 15px;
+    text-decoration: none;
+    font-size: 17px; 
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.dark .top li a:hover {
+    background-color:lightgray;
+    border-radius: 4px;
+}
+
+  .dark .search{
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 100px;
+    padding: 5px 15px;
+    margin-left: 2px;
+    height: 35px;
+}
+
+ .dark .search input {
+    border: none;
+    outline: none;
+    font-size: 15px;
+    width: 50px;
+    background: transparent;
+}
+
+.dark .search button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color:black;
+    font-size: 15px;
+    padding: 2;
+    margin-left: 8px;
+}
+.dark #theme-toggle{
+    font-size: 20px;
+    margin-left: 15px;
+    color: beige;
+}
+.dark h1{
+    color:white;
+    text-align: center;
+}
+.dark h2,h3{
+    color: white;
+    font-size:xx-large;
+}
+.dark .cards{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.dark .card{
+    width: 400px;
+    height: auto;
+    border: 5px solid black;
+    color:white;
+    border-radius :15px;
+    flex-direction: column;
+    background-color:rgb(180, 178, 178);
+    align-items: center;
+    margin:50px;
+    
+}
+
+.dark .card img{
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+.dark .card:hover {
+  transform: scale(1.05);
+}
+.dark .rank {
+    background-color:white;
+    color: black;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 25px;
+    margin-right: 10px;
+}
+.dark .rank:hover{
+    background-color:black;
+    color:white;
+}
+.dark .details {  max-height: 0;  overflow: hidden;  transition: 0.4s;} 
+.dark .card.active {  
+         transform: scale(1.05);
+ }
+.dark .card.active .details { 
+     max-height: 2000px;  margin-top: 10px;
+}
+.dark button {
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 50px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+.dark button:hover {
+  border: 2px solid black;  
+  background-color: black;
+  color: white;
+}
+.dark footer{
+    color:white;
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}

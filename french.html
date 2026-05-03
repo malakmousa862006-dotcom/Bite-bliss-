@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.french</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="myStyle.css">
+    </head>
+    <body>
+      <nav>
+     <ul class="top">
+       
+        
+        <li><a href="index.html">Home</a></li>
+
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes..."
+                >
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+                
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+
+
+          <li><a href ="logain.html" > login</a></li>
+
+
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+
+
+
+                  <button onclick="themeToggle()" style="color: white;">Change Theme</button>
+                
+            
+        </li>
+      </ul>
+  </nav>
+  <div class="paragraph">
+   <img src="malak.jpg" alt="chef image" width="200" height="200">
+   <p> <b>“Your favorite recipes start here with Chef 'Millie' 🍽️✨”</b> </p>
+ </div>   
+ <div class="layout-controls">
+<button onclick="setLayout('grid')">row</button>
+<button onclick="setLayout('column')">column</button>
+</div>
+ <div class="cards" id="cardsContainer">
+ <div class="card">
+    <img src="frensh onion soup.jfif"  alt="French onion soup" width="300" height="300">
+    <h2>🍽️ French onion soup Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li> 
+             <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+French onion soup is a classic dish from France known for its rich, comforting flavor.
+<br>
+<strong>Ingredients</strong>
+<br>
+Onions
+<br>
+Butter
+<br>
+Beef broth
+<br>
+Garlic
+<br>
+Salt & pepper
+<br>
+Sugar (optional)
+<br>
+Bread (toasted)
+<br>
+Cheese (like Gruyère or mozzarella)
+<br>
+<strong>Method</strong>
+<br>
+Slice the onions thinly.
+<br>
+Cook onions in butter on low heat until caramelized (golden brown and soft).
+<br>
+Add garlic and cook briefly.
+<br>
+Pour in beef broth and let it simmer.
+<br>
+Season with salt, pepper, and a little sugar if needed.
+<br>
+Pour soup into bowls.
+<br>
+Top with toasted bread and cheese.
+<br>
+Bake until cheese is melted and bubbly.
+<br>
+Serve hot.
+    </p>
+
+        </li>
+
+    </ul>
+       
+ </div>
+  <div class="card">
+    <img src="ecklluer.jfif"  alt="Éclair" width="300" height="300">
+    <h2>🍽️ Éclair Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+        The *éclair* is a French pastry from 19th-century France, named “lightning” for how quickly its eaten and admired.
+
+        <br>
+        <strong>Ingredients</strong>
+        <br>
+Flour
+<br>
+Butter
+<br>
+Water
+<br>
+Eggs
+<br>
+Milk
+<br>
+Sugar
+<br>
+Vanilla
+<br>
+Chocolate
+<br>
+<strong>Method</strong>
+<br>
+Boil water and butter in a pot.
+<br>
+Add flour and mix until a dough forms.
+<br>
+Remove from heat and add eggs one by one.
+<br>
+Pipe the dough into long shapes on a baking tray.
+<br>
+Bake until golden and puffed.
+<br>
+Prepare cream by heating milk with sugar and vanilla.
+<br>
+Fill the éclairs with cream.
+<br>
+Melt chocolate and spread on top.
+<br>
+Let set and serve.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="tartiflette frensh.jfif"  alt="tartiflette" width="300" height="300">
+    <h2>🍽️ tartiflette Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+*Tartiflette* is a traditional hearty dish from the French Alps of France, created in the 20th century and inspired by rustic mountain cooking.
+<br>
+<strong>Ingredients</strong>
+<br>
+Potatoes
+<br>
+Reblochon cheese (or any halal-friendly soft cheese)
+<br>
+Onions
+<br>
+Halal turkey bacon or beef strips (instead of lardons)
+<br>
+Cream
+<br>
+White wine (optional → can be replaced with chicken/vegetable broth)
+<br>
+Salt & pepper
+<br>
+<strong>Method</strong>
+<br>
+Boil the potatoes until slightly tender, then slice them.
+<br>
+Cook onions and halal turkey/beef strips in a pan until golden.
+<br>
+Layer potatoes, onion-meat mixture, and cream in a baking dish.
+<br>
+Add pieces of cheese on top.
+<br>
+Bake until melted, bubbly, and golden.
+<br>
+Serve hot.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="Crème brûlée.jfif"  alt="Crème brûlée" width="300" height="300">
+    <h2>🍽️  Crème brûlée Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+     *Crème brûlée* is a classic French dessert from France, popularized in aristocratic kitchens in the 17th-18th century and known for its signature caramelized sugar crust.
+
+     <br>
+<strong>Ingredients</strong>
+<br>
+Cream
+<br>
+Egg yolks
+<br>
+Sugar
+<br>
+Vanilla
+<br>
+Brown sugar (for topping)
+<br>
+<strong>Method</strong>
+<br>
+Heat the cream with vanilla until warm (not boiling).
+<br>
+Whisk egg yolks with sugar until smooth.
+<br>
+Slowly mix the warm cream into the egg mixture.
+<br>
+Pour into ramekins and bake in a water bath until set.
+<br>
+Cool completely, then chill.
+<br>
+Sprinkle brown sugar on top.
+<br>
+Caramelize the sugar with a torch or hot grill until a crisp layer forms.
+<br>
+Serve cold.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+  <div class="card">
+    <img src="Ratatouille.jfif"  alt="Ratatouille" width="300" height="300">
+    <h2>🍽️ Ratatouille Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+     *Ratatouille* is a traditional vegetable dish from the Provence region of France, rooted in rustic 18th-19th century countryside cooking that celebrates simple, seasonal ingredients.
+
+     <br>
+<strong>Ingredients</strong>
+<br>
+Eggplant
+<br>
+Zucchini
+<br>
+Tomatoes
+<br>
+Bell peppers
+<br>
+Onion
+<br>
+Garlic
+<br>
+Olive oil
+<br>
+Salt & pepper
+<br>
+Herbs (thyme, basil, or herbes de Provence)
+<br>
+<strong>Method</strong>
+<br>
+Chop all vegetables into similar-sized pieces.
+<br>
+Sauté onions and garlic in olive oil until soft.
+<br>
+Add the rest of the vegetables and cook slowly.
+<br>
+Season with salt, pepper, and herbs.
+<br>
+Simmer until the vegetables are tender but not mushy.
+<br>
+Serve warm or at room temperature.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+<div class="card">
+    <img src="clafoutis frensh.jfif"  alt="Clafoutis " width="300" height="300">
+    <h2>🍽️ Clafoutis Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+     *Clafoutis* is a traditional French dessert from France, originating in the rural Limousin region in the 19th century, known for its simple country-style baking with seasonal fruit.
+     <br>
+<strong>Ingredients</strong>
+<br>
+Cherries (traditionally)
+<br>
+Eggs
+<br>
+Milk
+<br>
+Flour
+<br>
+Sugar
+<br>
+Butter
+<br>
+Vanilla (optional)
+<br>
+<strong>Method</strong>
+<br>
+Preheat the oven and butter a baking dish.
+<br>
+Place the cherries in the dish.
+<br>
+Mix eggs, milk, flour, sugar, and vanilla into a smooth batter.
+<br>
+Pour the batter over the cherries.
+<br>
+Bake until puffed, golden, and set in the center.
+<br>
+Let it cool slightly, then serve.
+    </p>
+        </li>
+
+    </ul>
+ </div> 
+ </div>
+ <footer>
+    <p>© 2026 Capital University. All Rights Reserved.</p>
+    <p>Faculty of Computer Science & Artificial Intelligence</p>
+</footer>
+    
+<script>
+function setLayout(type) {
+  const container = document.getElementById("cardsContainer");
+
+  container.classList.remove("grid", "column");
+  container.classList.add(type);
+
+  // نحفظ اختيار المستخدم
+  localStorage.setItem("layout", type);
+}
+
+// لما الصفحة تفتح
+window.onload = function() {
+  const savedLayout = localStorage.getItem("layout") || "grid";
+  setLayout(savedLayout);
+};
+</script>
+     <script src="myStyle.js"></script>
+
+    </body>
+</body>
+
+</html>

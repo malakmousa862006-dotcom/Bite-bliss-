@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.turkish</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="cnn.css">
+    </head>
+   
+
+<body class="home-padge" >
+      <nav>
+    <ul class="top">
+       
+        
+        <li><a href="index.html">Home</a></li>
+
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes..."
+                >
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+                
+              
+            
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+
+
+          <li><a href ="logain.html" > login</a></li>
+
+
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+
+
+
+                <button onclick=" toggleTheme()" style="color: white;">Change-Theme</button>
+        </li>
+    </ul>
+</nav>
+
+  <div class="paragraph">
+   <img src="chef nour.jpg.jpg" alt="chef image" width="200" height="200" style="border:transparent;">
+   <p> <b>“"The best recipes start here with the most famous chef in Turkey, Nour Wael." 👩‍🍳🍳✨”</b> </p>
+ </div> 
+ <div class="layout-controls">
+    <button onclick="setLayout('grid')">row</button>
+    <button onclick="setLayout('column')">column</button>
+ </div>  
+ <div class="cards" id="cardsContainer">
+    <div class="card">
+
+ 
+    <img src="sultan delight.jpg.jpg"  alt="sultan" width="300" height="300">
+    <h2>🍽️ Sultan's Delight (Hünkar Beğendi)</h2>
+    <h3>A Famous Turkish Classic </h3>
+    <p class="detalis">Cook the Meat: Sauté cubed beef or lamb with onions, garlic, and tomato paste until perfectly tender.
+
+Roast the Eggplant: Roast whole eggplants until the skin is charred and the inside is soft, then peel and mash them.
+
+Make the Puree: Whisk melted butter, flour, warm milk, and grated cheese, then fold in the mashed eggplant for a creamy base.
+
+Serve: Top the rich, creamy eggplant puree with the warm, slow-cooked meat stew and enjoy!</p>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)"> View details</button></li>
+
+    </ul>
+ </div>
+
+  
+    <div class="card">
+    <img src="turkish shawerma.jpg.jpg"  alt="tabola" width="300" height="300">
+    <h2>🍽️Döner Kebab (Turkish Shawarma) </h2>
+    <p class="detalis">   Marinate the Meat: Soak thin slices of beef, lamb, or chicken in a rich mixture of yogurt, garlic, olive oil, and warm Turkish spices.
+
+Roast to Perfection: Traditionally cooked on a vertical rotisserie, or pan-fried at home on high heat until the edges are beautifully charred and crispy.
+
+Slice Thinly: Carve the tender, juicy meat into very thin, melt-in-your-mouth strips.
+
+Serve and Enjoy: Wrap the meat in warm flatbread, topped with fresh onions, tomatoes, lettuce, and a generous drizzle of garlic yogurt sauce!</p>
+
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)"> View details</button></li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="turkish pizza.jpg.jpg"  alt="pizaa" width="300" height="300">
+    <h2>🍽️ Lahmacun (Turkish Pizza)</h2>
+    <p class="detalis">  Prepare the Dough: Roll out small balls of fresh dough into very thin, circular sheets to ensure a light and crispy base.
+
+Make the Topping: Mix minced meat with finely chopped onions, garlic, tomatoes, parsley, and a blend of Turkish peppers and spices.
+
+Spread and Bake: Spread a thin layer of the spicy meat mixture over the dough and bake in a hot oven until the edges are golden and crunchy.
+
+Serve with Toppings: Garnish with a squeeze of fresh lemon, some parsley, and sliced onions, then roll it up like a wrap to enjoy!  </p>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)"> View details</button></li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="warak 3enab.jpg.jpg"  alt="wraaanb" width="300" height="300">
+    <h2>🍽️ Turkish stuffed grape leaves </h2>
+    <p class="detalis">  Prepare the Filling: Sauté rice with onions, pine nuts, currants, and a blend of aromatic herbs like dill, parsley, and warm spices.
+
+Stuff and Roll: Place a small spoonful of the rice mixture on each grape leaf, then roll them tightly into thin, cigar-like shapes.
+
+Simmer Slowly: Layer the rolled leaves in a pot, add plenty of extra virgin olive oil, water, and lemon slices, then cook on low heat until tender.
+
+Cool and Serve: Allow the sarma to cool completely in the pot to absorb the flavors, then serve chilled as a refreshing and healthy treat! </p>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)"> View details</button></li>
+
+    </ul>
+ </div>
+  <div class="card">
+    <img src="honkar.jpg.jpg"  alt="Halawet El Jibn" width="300" height="300">
+    <h2>🍽️  Hünkar Beğendi</h2>
+    <p class="detalis">  beef with chopped onions, peppers, and tomato paste until tender, then simmer with a little water until the sauce thickens.
+2.	Roast the Eggplant: Roast whole eggplants over an open flame or in the oven until charred and soft, then peel them and mash the smoky flesh into a smooth pulp.
+3.	Make the Béchamel Base: Prepare a light roux by whisking flour and butter, then slowly add milk and grated cheese (like Kasseri or Gruyère) until you have a creamy sauce.
+4.	Combine and Serve: Fold the mashed eggplant into the cheesy sauce to create the "Beğendi" base, plate it, and top it with the warm meat mixture.  </p>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)"> View details</button></li>
+
+    </ul>
+ </div>
+<div class="card">
+    <img src="turkish kufta.jpg.jpg"  alt="kowfta " width="300" height="300">
+    <h2>🍽️ Turkish Köfte (Classic Meatballs)</h2>
+    <p class="detalis">   Ingredients:
+Ground beef or lamb mixed with finely grated onions, minced garlic, and fresh parsley.
+Seasoned with breadcrumbs, an egg, and a blend of cumin, black pepper, and Turkish red pepper flakes. </p>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li><button onclick="toggleDetails(this)"> View details</button></li>
+
+    </ul>
+ </div> 
+ </div>
+ <footer>
+    <p>© 2026 Capital University. All Rights Reserved.</p>
+    <p>Faculty of Computer Science & Artificial Intelligence</p>
+</footer>
+
+<script src="myStyle.js"></script>
+<script>
+function setLayout(type) {
+  const container = document.getElementById("cardsContainer");
+
+  container.classList.remove("grid", "column");
+  container.classList.add(type);
+  localStorage.setItem("layout", type);
+}
+
+window.onload = function() {
+  const savedLayout = localStorage.getItem("layout") || "grid";
+  setLayout(savedLayout);
+};
+</script>
+    
+    </body>
+</html>

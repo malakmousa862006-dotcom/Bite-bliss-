@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.make order</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="make_order.css">
+    </head>
+    <body>
+      <nav>
+       <ul class="top">
+         <li><a href="index.html">Home</a></li>
+         <li><a href="make_order.html">Make Order</a></li>
+         <li><a href="about_us.html">About Us</a></li>
+         <li><a href="top_recipes.html">Top Recipes</a></li>
+
+         <li>
+            <div class="search-box">
+                <input type="text" placeholder="Search for recipes...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+         </li>
+        <li><a href="contact_us.html">Contact Us</a></li>
+        <li><a href="logain.html">Login</a></li>
+        <li><a href="signup.html">sign_up</a></li>
+        <li>
+          <button onclick="toggleTheme()" style="color: white;">Change-Theme</button>
+        </li>
+      </ul>
+  </nav>
+    <section>
+      <h2>Grab a meal</h2>
+    <div class = "orderpage">
+      <form class ="form_container" method="post">
+        <div class="name">
+            <label for="fname">First name:</label>
+            <input type="text" id="fname" name="fname" >
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname">
+        </div>   
+            <label for="phonenum">Contact:</label>
+            <input type="text" id="phonenum" name="phonenum" placeholder="mobile phone number" >
+            <label for="message">Your order:</label>
+            <input type="text" id="order" name="order" placeholder="order your favourites " >
+            <label for="address">Address:</label>
+            <textarea id="address" name="adress" rows="2" placeholder="address details" ></textarea>
+            <label for="notes">Add notes:</label>
+            <textarea id="notes" name="notes" rows="2"></textarea>
+            <label for="pay">Payment method:</label>
+            <select id="pay" name="pay" required>
+                <option value="cash" selected>cash on delivery</option> 
+                <option value="visa">Visa</option>
+                <option value="instapay">Instapay</option>
+            </select>
+        <div>
+            <button type="button" onclick="sendMessageOrder()">Order now</button>
+             <h2 id="result"></h2>
+        </div>
+      </form>
+    </div>  
+  </section>
+    <script src="myStyle.js"></script>
+   <script>
+
+function sendMessageOrder(){
+
+    let fname = document.getElementById("fname").value;
+    let lname = document.getElementById("lname").value;
+    let phone = document.getElementById("phonenum").value;
+    let order = document.getElementById("order").value;
+    let address = document.getElementById("address").value;
+
+    if(fname.trim() === ""){
+        alert("First name is required");
+        return false;
+    }
+
+    if(lname.trim() === ""){
+        alert("Last name is required");
+        return false;
+    }
+
+    if(phone.trim() === ""){
+        alert("Phone number is required");
+        return false;
+    }
+
+    if(isNaN(phone)){
+        alert("Phone number must contain numbers only");
+        return false;
+    }
+
+    if(order.trim() === ""){
+        alert("Please enter your order");
+        return false;
+    }
+
+    if(address.trim() === ""){
+        alert("Address is required");
+        return false;
+    }
+
+    localStorage.setItem("userName", fname);
+
+    document.getElementById("result").innerHTML =
+    "Thank you, " + fname +
+    "! Your order will arrive within one hour 💖";
+    
+    document.querySelector("form").reset();
+
+    setTimeout(function(){
+       document.getElementById("result").innerHTML ="";
+    }, 5000);
+
+
+    return false;
+}
+
+</script>        
+    </body>
+<footer>
+ <p> © 2026  Helwan University. All Rights Reserved .</p>
+<p> Faculty of Computer Science and Artificial Intelligence</p>
+</footer>
+</html>

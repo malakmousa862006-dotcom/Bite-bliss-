@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>contact us</title>
+    <link rel="stylesheet" href="contact_us.css">
+</head>
+    <body>
+      <nav>
+       <ul class="top">
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes..."
+                >
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+                
+              
+            
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+
+
+          <li><a href ="logain.html" > login</a></li>
+
+
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+
+
+
+                  <button style="color:white ;" onclick="toggleTheme()">change theme</button>
+                
+            
+        </li>
+      </ul>
+  </nav>
+ <main class="main-signup">
+   <div class="x">
+    <fieldset>
+      <form class="form_container">
+        <div>
+            <label for="name"> Name : </label><br>
+            <input id="name" type="text" placeholder="what is your name ?" required>
+        </div> 
+        <div>
+            <label for="email">Email : </label><br>
+            <input id="email" type="text"  placeholder="what is your email ?" required>
+        </div>  
+        <div> 
+            <label for="phone">Phone number : </label><br>
+            <input id="phone"   placeholder="what is your phone number ?" required>
+        </div>  
+        <div> 
+               <label for="note">Note :</label><br>
+            <textarea id="note" placeholder="what is in your mind ?"></textarea><br>
+        </div>  
+        <div> 
+             <button onclick="sendMessage()">Contact Us </button>
+             <h2 id="result"></h2>
+        </div>
+      </form>
+    </fieldset>
+   </div> 
+ </main>
+ <script src="myStyle.js"></script>
+<footer>
+    <p>© 2026 Capital University. All Rights Reserved.</p>
+    <p>Faculty of Computer Science & Artificial Intelligence</p>
+</footer>
+</body>
+</html>

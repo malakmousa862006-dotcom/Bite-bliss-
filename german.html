@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Bite bliss.german</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="myStyle.css">
+    </head>
+    <body>
+      <nav>
+     <ul class="top">
+       
+        
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="make_order.html">Make Order</a>
+        </li>
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for recipes..."
+                >
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+                
+              
+            
+        <li><a href="about_us.html">About Us</a></li>
+        <li><a href="top_recipes.html">Top Recipes</a></li>
+        <li><a href ="contact_us.html" > contact us</a></li>
+
+
+          <li><a href ="logain.html" > login</a></li>
+
+
+            <li><a href ="signup.html" > sign-up</a></li>
+            <li>
+
+
+
+                  <button style="color:white ;" onclick="toggleTheme()">change theme</button>
+                
+            
+        </li>
+      </ul>
+  </nav>
+  <div class="paragraph">
+   <img src="6017210475910728799.jpg" alt="chef image" width="200" height="200">
+   <p> <b>“Your favorite recipes start here with Chef 'Malak mohamed' 🍽️✨”</b> </p>
+ </div>   
+ <div class="layout-controls">
+    <button onclick="setLayout('grid')">row</button>
+     <button onclick="setLayout('column')">column</button>
+
+ </div>
+ <div class="cards" id="cardsContainer">
+ <div class="card">
+    <img src="6017210475910728801.jpg"  alt="Sauerbraten" width="300" height="300">
+    <h2>🍽️ Sauerbraten Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li> 
+             <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+    Sauerbraten is a traditional German pot roast with a rich sweet and sour flavor.
+<br>
+<strong>Ingredients</strong>
+<br>
+Beef roast
+<br>
+Onion
+<br>
+Vinegar
+<br>
+Water
+<br>
+Carrots
+<br>
+Salt & pepper
+<br>
+Sugar
+<br>
+Raisins (optional)
+<br>
+<strong>Method</strong>
+<br>
+Marinate the beef in vinegar and spices for several hours.
+<br>
+Cook onion and carrots in a pot.
+<br>
+Add the beef and marinade.
+<br>
+Season and cook slowly until tender.
+<br>
+Serve hot with potatoes or bread.
+    </p>
+
+        </li>
+
+    </ul>
+       
+ </div>
+  <div class="card">
+    <img src="Eintopf.jpg"  alt="Eintopf" width="300" height="300">
+    <h2>🍽️ Eintopf Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+        Eintopf is a traditional German one-pot stew made with meat and vegetables.
+        <br>
+        <strong>Ingredients</strong>
+        <br>
+Beef or chicken
+<br>
+Potatoes
+<br>
+Carrots
+<br>
+Onion
+<br>
+Leek
+<br>
+Broth
+<br>
+Salt & pepper
+<br>
+<strong>Method</strong>
+<br>
+Chop the vegetables.
+<br>
+Cook onion and meat in a pot.
+<br>
+Add vegetables and broth.
+<br>
+Season with salt and pepper.
+<br>
+Cook for 40 minutes and serve hot.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="kartoffelsalat.jpg"  alt="kartoffelsalat" width="300" height="300">
+    <h2>🍽️ kartoffelsalat Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+ kartoffelsalat is a traditional German potato salad served cold or warm.
+<br>
+<strong>Ingredients</strong>
+<br>
+Potatoes
+<br>
+Onion
+<br>
+Cucumber pickles
+<br>
+Mayonnaise or vinegar
+<br>
+Mustard
+<br>
+Salt & pepper
+<br>
+<strong>Method</strong>
+<br>
+Boil and slice the potatoes.
+<br>
+Chop the onion and pickles.
+<br>
+Mix mayonnaise or vinegar with mustard.
+<br>
+Add everything together and mix well.
+<br>
+Serve cold or warm.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+ <div class="card">
+    <img src="Schnitzel.jpg"  alt="Schnitzel" width="300" height="300">
+    <h2>🍽️ Schnitzel Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+     Schnitzel is a famous German dish made from thin breaded meat.
+     <br>
+<strong>Ingredients</strong>
+<br>
+Chicken or veal
+<br>
+Flour
+<br>
+Eggs
+<br>
+Breadcrumbs
+<br>
+Salt & pepper
+<br>
+Oil
+<br>
+<strong>Method</strong>
+<br>
+Flatten the meat.
+<br>
+Season with salt and pepper.
+<br>
+Coat with flour, eggs, and breadcrumbs.
+<br>
+Fry in hot oil until golden.
+<br>
+Serve hot with potatoes or salad.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+  <div class="card">
+    <img src="spazle.jpg"  alt="spazle" width="300" height="300">
+    <h2>🍽️ Spätzle Recipe </h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+        Spätzle is a soft German egg noodle usually served as a side dish.
+        <br>
+     <strong>Ingredients</strong>
+<br>
+Flour
+<br>
+Eggs
+<br>
+Milk or water
+<br>
+Salt
+<br>
+Butter
+<br>
+<strong>Method</strong>
+<br>
+Mix flour, eggs, milk, and salt into a soft dough.
+<br>
+Drop small pieces of dough into boiling water.
+<br>
+Cook until they float.
+<br>
+Drain and mix with butter.
+<br>
+Serve warm.
+    </p>
+        </li>
+
+    </ul>
+ </div>
+<div class="card">
+    <img src="apfelstrudel.jpg"  alt="apfelstrudel " width="300" height="300">
+    <h2>🍽️ Apfelstrudel Recipe</h2>
+    <ul>
+        <li><a href="make_order.html"> Order now</a></li>
+        <li>Add to favorite <button>❤️</button></li>
+        <li>
+            <button onclick="toggleDetails(this)">View Details</button>
+
+    <p class="details">
+     Apfelstrudel is a famous German dessert made with apples and pastry.<br>
+<strong>Ingredients</strong>
+<br>
+Apples
+<br>
+Pastry dough
+<br>
+Sugar
+<br>
+Cinnamon
+<br>
+Butter
+<br>
+Raisins (optional)
+<br>
+<strong>Method</strong>
+<br>
+Slice the apples.
+<br>
+Mix apples with sugar and cinnamon.
+<br>
+Put the filling in the pastry dough.
+<br>
+Roll the dough and brush with butter.
+<br>
+Bake until golden and serve warm.
+    </p>
+        </li>
+
+    </ul>
+ </div> 
+ </div>
+ <footer>
+    <p>© 2026 Capital University. All Rights Reserved.</p>
+    <p>Faculty of Computer Science & Artificial Intelligence</p>
+</footer>
+ <script src="myStyle.js"></script>
+ <script>
+function setLayout(type) {
+  const container = document.getElementById("cardsContainer");
+
+  container.classList.remove("grid", "column");
+  container.classList.add(type);
+
+  // نحفظ اختيار المستخدم
+  localStorage.setItem("layout", type);
+}
+
+// لما الصفحة تفتح
+window.onload = function() {
+  const savedLayout = localStorage.getItem("layout") || "grid";
+  setLayout(savedLayout);
+};
+</script>
+    
+    </body>
+
+</html>
